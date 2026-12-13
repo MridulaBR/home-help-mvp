@@ -1,5 +1,5 @@
 // Local dev server: serves public/ and routes POST /api/chat to the same handler Vercel runs.
-// Usage: node server.js   (reads .env; never commit .env)
+// Usage: node dev-server.js   (reads .env; never commit .env)
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";

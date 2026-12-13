@@ -1,4 +1,4 @@
 # Local-only files; Vercel serves public/ and api/chat.js
-server.js
+dev-server.js
 test/
 docs/
