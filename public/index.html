@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Help: help during your home service</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="phone">
+  <header class="bar">
+    <button class="backbtn" id="navBack" aria-label="Back" hidden>←</button>
+    <div class="bartext">
+      <p class="brand" id="barTitle">Your booking</p>
+      <p class="tag" id="barTag">Live tracking</p>
+    </div>
+    <button class="topHelp" id="openHelp" aria-label="Get help with this booking">Need help?</button>
+  </header>
+
+  <!-- Screen 1: booking tracker, where Help lives -->
+  <section id="tracker" class="screen">
+    <div class="map" id="map" role="img"></div>
+    <div class="bk">
+      <p class="bk-service" id="bkService"></p>
+      <p class="bk-slot" id="bkSlot"></p>
+      <div class="pro" id="bkPro"></div>
+      <p class="bk-status" id="bkStatus"></p>
+      <ol class="steps" id="bkSteps"></ol>
+    </div>
+
+    <details class="demo">
+      <summary>Demo settings (for testers)</summary>
+      <label class="q" for="demoScenario">Booking situation</label>
+      <select id="demoScenario"></select>
+      <label class="q" for="demoService">Service</label>
+      <select id="demoService"></select>
+      <p class="fine">Demo booking for testing. In the real app this status comes from live tracking. Nothing you type is stored.</p>
+    </details>
+  </section>
+
+  <!-- Screen 2: chat -->
+  <section id="chat" class="screen" hidden>
+    <div class="ctx" id="ctx"></div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="chips quick" id="quick"></div>
+    <form class="composer" id="form">
+      <label for="msg" class="sr">Your message</label>
+      <input id="msg" autocomplete="off" maxlength="800" placeholder="Tell us what’s happening…">
+      <button class="send" aria-label="Send">➤</button>
+    </form>
+  </section>
+
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
